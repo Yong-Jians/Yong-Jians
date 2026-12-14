@@ -29,7 +29,7 @@ I enjoy experimenting with different technologies, solving challenging problems,
 
 **Databases & Infrastructure**
 
-![MySQL](https://skillicons.dev/icons?i=mysql) ![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![Redis](https://skillicons.dev/icons?i=redis) ![Supabase](https://skillicons.dev/icons?i=supabase) ![Docker](https://skillicons.dev/icons?i=docker) ![Kubernetes](https://skillicons.dev/icons?i=kubernetes) ![GitHub Actions](https://skillicons.dev/icons?i=githubactions)
+![MySQL](https://skillicons.dev/icons?i=mysql) ![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![Redis](https://skillicons.dev/icons?i=redis) ![Supabase](https://skillicons.dev/icons?i=supabase) ![Docker](https://skillicons.dev/icons?i=docker)  ![GitHub Actions](https://skillicons.dev/icons?i=githubactions)
 
 **Tools & Other Technologies**
 
