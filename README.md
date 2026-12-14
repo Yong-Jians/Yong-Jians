@@ -25,7 +25,7 @@ I enjoy experimenting with different technologies, solving challenging problems,
 
 **Languages**
 
-![JavaScript](https://skillicons.dev/icons?i=js) ![Python](https://skillicons.dev/icons?i=python) ![Lua](https://skillicons.dev/icons?i=lua) ![HTML](https://skillicons.dev/icons?i=html) ![CSS](https://skillicons.dev/icons?i=css) ![C#](https://skillicons.dev/icons?i=cs)
+![JavaScript](https://skillicons.dev/icons?i=js) ![Python](https://skillicons.dev/icons?i=python) ![Lua](https://skillicons.dev/icons?i=lua)  ![C#](https://skillicons.dev/icons?i=cs)
 
 
 **Development**
