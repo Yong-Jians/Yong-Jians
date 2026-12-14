@@ -1,4 +1,4 @@
-# Hi, I'm Yong 👋
+# Hi, I'm YJ 👋
 
 **Full-Stack Developer | Backend Enthusiast | ML Explorer**
 
