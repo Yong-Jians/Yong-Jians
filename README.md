@@ -47,7 +47,7 @@ I enjoy experimenting with different technologies, solving challenging problems,
 | Project | Description |
 |---|---|
 | Musicify | Music streaming application built with React and Node.js. |
-| ChatApp | Messaging application exploring backend communication. |
+| NostaMemo | Tinder + Omegle inspired app . |
 | Mediasoup / WebRTC | Experimenting with real-time audio and video communication using SFU architecture. |
 | Learning Quest | Educational application with interactive learning features. |
 
